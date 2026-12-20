@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/best-flight-game-20261219-1200/gunawanp-ux/flight-game-20261220/rank.svg)
 ![reward](https://make.fun/badge/best-flight-game-20261219-1200/gunawanp-ux/flight-game-20261220/reward.svg)
 
+Bounty: [https://make.fun/bounty/best-flight-game-20261219-1200](https://make.fun/bounty/best-flight-game-20261219-1200)
+
 A complete little flight game in plain canvas 2D — no libraries, no network,
 no build step. You fly the valley post in a red-and-cream courier plane over
 the Emerald Valley: the Sawtooth Range and snow-capped Bald Peak, an S-curve
